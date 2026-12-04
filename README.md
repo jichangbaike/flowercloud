@@ -9,7 +9,7 @@ FlowerCloud 还是比较稳定的，有技术能力，流媒体解锁比较稳�
 > 
 > 本文档仅作信息整理与使用经验分享，不构成任何形式的使用承诺。
 > 
-> 文档更新时间：2026-07-03
+> 文档更新时间：2026-12-04
 
 
 > [!WARNING]
@@ -114,9 +114,9 @@ FlowerCloud 当前提供以下套餐类型，**所有套餐均仅限账户注册
 
 ## 五、限时活动和优惠码
 
-- 7月全场9折优惠码： ZO4WAJH92H
+- **【圣诞8折优惠码】 M7VL8SAK5R**
 
-- 2026年7月1日0:00开始到7月31日23:59
+- **2026年12月1日0:00开始到12月31日23:59**
 
 - 全场 9 折，不包括 Air / 企业套餐
 
@@ -156,9 +156,9 @@ FlowerCloud 当前提供以下套餐类型，**所有套餐均仅限账户注册
 
 不同节点解锁情况存在差异，建议在客户端内切换节点测试。
 
-<img src="https://raw.githubusercontent.com/jichangbaike/flowercloud/refs/heads/main/images/flowercloud-test-20260421.jpg" alt="FlowerCloud 花云 测试图">
+<img src="https://raw.githubusercontent.com/jichangbaike/flowercloud/refs/heads/main/images/flowercloud-test-202611102.jpg" alt="FlowerCloud 花云 测试图">
 
-测试时间：2026-04-21
+测试时间：2026-11-02，测试网络：天津1Gbps
 
 ---
 
@@ -206,5 +206,5 @@ FlowerCloud 并非噱头型机场，其主要优势在于：
 如发现相关情况，维护者将保留证据并按平台规则处理。
 
 - **Maintained by:** `jichangbaike`  
-- **Last Updated:** `2026-07-03`  
-- **Version:** `v1.3`
+- **Last Updated:** `2026-12-04`  
+- **Version:** `v1.4`
