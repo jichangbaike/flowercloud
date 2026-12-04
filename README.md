@@ -156,7 +156,7 @@ FlowerCloud 当前提供以下套餐类型，**所有套餐均仅限账户注册
 
 不同节点解锁情况存在差异，建议在客户端内切换节点测试。
 
-<img src="https://raw.githubusercontent.com/jichangbaike/flowercloud/refs/heads/main/images/flowercloud-test-202611102.jpg" alt="FlowerCloud 花云 测试图">
+<img src="https://raw.githubusercontent.com/jichangbaike/flowercloud/refs/heads/main/images/flowercloud-test-20261102.jpg" alt="FlowerCloud 花云 测试图">
 
 测试时间：2026-11-02，测试网络：天津1Gbps
 
